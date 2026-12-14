@@ -2,7 +2,7 @@
 
 Controlla i file presenze prima del cedolino.
 
-1. **[Scarica la versione 0.10.0](https://github.com/paront0/controllo-presenze-download/raw/main/0.10.0/programma.exe)** e mettila in una cartella, per esempio sul desktop.
+1. **[Scarica la versione 0.10.1](https://github.com/paront0/controllo-presenze-download/raw/main/0.10.1/programma.exe)** e mettila in una cartella, per esempio sul desktop.
 2. Avviala e scegli la cartella di rete dello studio, la stessa su ogni PC.
 3. Al primo avvio crea l'amministratore, poi scrivi in «Licenza» il codice di attivazione ricevuto.
 
